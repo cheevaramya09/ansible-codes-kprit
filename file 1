@@ -1,0 +1,9 @@
+---
+- name: Samleplaybook
+  hosts: all
+  become: yes
+  tasks:
+  - name: install apache webserver
+    ansible.builtin.yum:
+      name: httpd
+      state: present
