@@ -19,7 +19,7 @@
     - name: Download Docker architecture image from GitHub
       ansible.builtin.get_url:
         url: https://github.com/cheevaramya09/ansible-codes-kprit/blob/9d016f8cccad9f8b8311b50e58af974f930f8972/docker%20architecture.png
-        dest: /var/www/html/docker.jpg
+        dest: /var/www/html/docker.png
         mode: '0644'
     - name: Create index.html file
       ansible.builtin.copy:
