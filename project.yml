@@ -18,7 +18,7 @@
     
     - name: Download Docker architecture image from GitHub
       ansible.builtin.get_url:
-        url: https://github.com/Nandini082128/ansible-codes-kprit/blob/3ceb30f2ca318257e456e5ec163232cd5cafe0ad/docker%20architecture.webp?raw=true
+        url: https://github.com/cheevaramya09/ansible-codes-kprit/blob/9d016f8cccad9f8b8311b50e58af974f930f8972/docker%20architecture.png
         dest: /var/www/html/docker.jpg
         mode: '0644'
     - name: Create index.html file
@@ -44,7 +44,7 @@
             <li>Civil</li>
           </ul>
 
-          <h3><a href='http://raw.githubusercontent.com/Nandini082128/ansible-codes-kprit/3ceb30f2ca318257e456e5ec163232cd5cafe0ad/docker%20architecture.webp?raw=true' target='_blank'>Here is the Docker Architecture</a>
+          <h3><a href='https://github.com/cheevaramya09/ansible-codes-kprit/blob/9d016f8cccad9f8b8311b50e58af974f930f8972/docker%20architecture.png>
           </h3>
           </body>
           </html>
